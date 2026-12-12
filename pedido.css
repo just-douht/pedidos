@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+select, input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.total {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
